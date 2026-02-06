@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Copy of TRANNUM - Premium Punjabi E-commerce",
+  "description": "A high-end e-commerce platform for Punjabi dresses featuring a customer-facing storefront, order tracking, live chat, and a full admin dashboard powered by Supabase.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
